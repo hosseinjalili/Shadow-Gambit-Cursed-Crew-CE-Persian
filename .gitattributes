@@ -1,0 +1,6 @@
+* text=auto
+*.delta binary
+*.cmd text eol=crlf
+*.cs text eol=lf
+*.txt text eol=lf
+*.md text eol=lf
